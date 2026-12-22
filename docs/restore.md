@@ -12,7 +12,7 @@ xcode-select --install
 ## 2. Clone 這個 repo 並安裝 Homebrew 套件
 
 ```bash
-git clone git@github.com:YCHung1998/mac-setup.git ~/Desktop/mac-setup
+git clone https://github.com/YCHung1998/mac-setup.git ~/Desktop/mac-setup
 cd ~/Desktop/mac-setup
 brew bundle --file=Brewfile
 ```
